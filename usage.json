@@ -1,1 +1,9 @@
-ewogICJwbGFuIjogIlBvd2VyIiwKICAicGxhbl9wcmljZV9qcHkiOiAzNDk5LAogICJ3ZWVrbHlfdXNlZF9wZXJjZW50IjogMjgsCiAgIndlZWtseV9yZXNldF9hdCI6ICIyMDI2LTEyLTA1VDIzOjE3OjAwKzA5OjAwIiwKICAicHJldl93ZWVrbHlfdXNlZF9wZXJjZW50IjogMjcsCiAgInByZXZfdXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAzVDIwOjIwOjE0KzA5OjAwIiwKICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTA0VDA0OjQ0OjAzKzA5OjAwIgp9Cg==
+{
+  "plan": "Power",
+  "plan_price_jpy": 3499,
+  "weekly_used_percent": 28,
+  "weekly_reset_at": "2026-12-05T23:17:00+09:00",
+  "prev_weekly_used_percent": 28,
+  "prev_updated_at": "2026-12-04T04:44:03+09:00",
+  "updated_at": "2026-12-04T05:46:32+09:00"
+}
