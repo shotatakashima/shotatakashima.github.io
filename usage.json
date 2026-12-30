@@ -1,9 +1,9 @@
 {
   "plan": "Power",
   "plan_price_jpy": 3499,
-  "weekly_used_percent": 58,
+  "weekly_used_percent": 61,
   "weekly_reset_at": "2027-01-02T23:20:00+09:00",
-  "prev_weekly_used_percent": 57,
-  "prev_updated_at": "2026-12-29T15:23:45+09:00",
-  "updated_at": "2026-12-29T21:45:44+09:00"
+  "prev_weekly_used_percent": 58,
+  "prev_updated_at": "2026-12-29T21:45:44+09:00",
+  "updated_at": "2026-12-30T09:23:38+09:00"
 }
